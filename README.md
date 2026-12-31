@@ -87,6 +87,8 @@ App Android y panel web para productores ganaderos argentinos (dueños de estanc
 |---|---|
 | [**Tarefero**](https://play.google.com/store/apps/details?id=com.haberleslucas.yerbaapp) · Google Play | App móvil para el cultivo de yerba mate: funcionamiento offline/online, sincronización y reportes. |
 | **streeamtech.com** | Aplicación web completa: diseño UI/UX, frontend, backend y estructura de datos. |
+| [**AgroRutas**](https://github.com/HaberlesLucas/tp1-AgroRutas-moha) | Calcula la ruta más corta de maquinaria agrícola en un lote con obstáculos, con el algoritmo A\* implementado desde cero. API en Python con FastAPI y frontend en React. Trabajo práctico de IA. |
+| [**UI-Struct Parser**](https://github.com/HaberlesLucas/ui-struct-parser) | Analizador léxico y sintáctico para estructuras de interfaces: lexer y parser descendente recursivo LL(1) propios, con errores por línea y columna. React y TypeScript. Trabajo integrador de Teoría de la Computación. |
 | [**Vaca Manager App**](https://github.com/HaberlesLucas/Vaca-Manager-App/blob/main/README.pdf) | Gestión ganadera en Android nativo con Kotlin y SQLite. |
 | [**App Android**](https://github.com/HaberlesLucas/App-Android) | App práctica en Android nativo con RecyclerView y persistencia de datos. |
 
@@ -109,6 +111,8 @@ App Android y panel web para productores ganaderos argentinos (dueños de estanc
 **Backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
