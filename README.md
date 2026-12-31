@@ -14,7 +14,7 @@ Construyo sistemas de gestión y apps móviles de punta a punta: frontend, backe
 - 🏛️ **Desarrollador de Software** en la Contaduría General de la Provincia de Corrientes (Ministerio de Hacienda), desde febrero de 2026.
   - Desarrollo desde cero de un módulo del **SIIF** para digitalizar Órdenes de Provisión y Actas de Recepción: análisis, diseño e implementación con **Angular, Node.js y PL/SQL**.
   - Antes, en el mismo sistema: módulo de notificaciones por correo a usuarios externos con **Java, PL/SQL y Angular**.
-- 🎓 Terminando la **Licenciatura en Sistemas de Información** (UNNE, ~90 % de avance).
+- 🎓 **Analista Programador Universitario** (UNNE), a 2 materias de recibirme de **Licenciado en Sistemas de Información**.
 - 🤝 Abierto a propuestas de desarrollo **full stack** y **mobile**.
 
 ---
@@ -25,16 +25,13 @@ Construyo sistemas de gestión y apps móviles de punta a punta: frontend, backe
 
 App Android y panel web para productores ganaderos argentinos (dueños de estancias, encargados y veterinarios). La hice de punta a punta: app, backend, panel web, reglas de seguridad, publicación en Google Play y marca.
 
-<!-- TODO: reemplazar por el link cuando la app esté publicada -->
-<!-- [![Google Play](https://img.shields.io/badge/Google_Play-Descargar-414141?style=flat-square&logo=googleplay&logoColor=white)](LINK_DE_GOOGLE_PLAY) -->
+[![Google Play](https://img.shields.io/badge/Google_Play-Descargar-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.haberleslucas.asistenciadevacas)
 
-<!-- TODO: capturas. Tres en fila quedan bien en el perfil:
 <p align="center">
-  <img src="URL_CAPTURA_1" alt="Recuento por potrero" width="230"/>
-  <img src="URL_CAPTURA_2" alt="Decilo con tus palabras" width="230"/>
-  <img src="URL_CAPTURA_3" alt="Ficha del animal" width="230"/>
+  <img src="assets/rumbeador-tablero.png" alt="Tablero con el resumen del rodeo" width="230"/>
+  <img src="assets/rumbeador-recuento.png" alt="Recuento por potrero" width="230"/>
+  <img src="assets/rumbeador-ficha.png" alt="Ficha del animal" width="230"/>
 </p>
--->
 
 **Lo interesante en lo técnico**
 
@@ -85,8 +82,8 @@ App Android y panel web para productores ganaderos argentinos (dueños de estanc
 
 | Proyecto | Descripción |
 |---|---|
-| [**Tarefero**](https://play.google.com/store/apps/details?id=com.haberleslucas.yerbaapp) · Google Play | App móvil para el cultivo de yerba mate: funcionamiento offline/online, sincronización y reportes. |
-| **streeamtech.com** | Aplicación web completa: diseño UI/UX, frontend, backend y estructura de datos. |
+| **Tarefero** | App móvil para el cultivo de yerba mate: funcionamiento offline/online, sincronización y reportes. |
+| [**streeamtech.com**](https://streeamtech.com) | Aplicación web completa que desarrollé para un negocio con el que ya no trabajo: diseño UI/UX, frontend, backend y estructura de datos. |
 | [**AgroRutas**](https://github.com/HaberlesLucas/tp1-AgroRutas-moha) | Calcula la ruta más corta de maquinaria agrícola en un lote con obstáculos, con el algoritmo A\* implementado desde cero. API en Python con FastAPI y frontend en React. Trabajo práctico de IA. |
 | [**UI-Struct Parser**](https://github.com/HaberlesLucas/ui-struct-parser) | Analizador léxico y sintáctico para estructuras de interfaces: lexer y parser descendente recursivo LL(1) propios, con errores por línea y columna. React y TypeScript. Trabajo integrador de Teoría de la Computación. |
 | [**Vaca Manager App**](https://github.com/HaberlesLucas/Vaca-Manager-App/blob/main/README.pdf) | Gestión ganadera en Android nativo con Kotlin y SQLite. |
@@ -137,8 +134,8 @@ App Android y panel web para productores ganaderos argentinos (dueños de estanc
 
 ## 🎓 Formación
 
-- **Licenciatura en Sistemas de Información** · UNNE · 2020 – actualidad (~90 %)
-- **Analista Programador Universitario** · UNNE · título intermedio
+- **Licenciatura en Sistemas de Información** · UNNE · 2020 – actualidad (me faltan 2 materias)
+- **Analista Programador Universitario** · UNNE · título intermedio obtenido
 - **Técnico Superior en Infraestructura Informática** · ISFD Bella Vista, Corrientes · 2017 – 2019
 
 **Cursos y certificaciones**
