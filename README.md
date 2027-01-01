@@ -19,7 +19,7 @@ Construyo sistemas de gestión y apps móviles de punta a punta: frontend, backe
 
 ---
 
-## 🚀 Proyecto destacado
+## 🚀 Proyectos destacados
 
 ### 🐄 Rumbeador — gestión ganadera offline-first
 
@@ -78,6 +78,28 @@ App Android y panel web para productores ganaderos argentinos (dueños de estanc
 
 ---
 
+### 🦌 Rastro — salidas de caza deportiva sin señal
+
+App móvil offline-first para cazadores deportivos. En prueba cerrada en Google Play.
+
+- **GPS en segundo plano.** Registra el recorrido con la pantalla apagada, marca puntos con fotos y guía de vuelta al inicio.
+- **Mapas offline** con Mapbox, mapa de calor y repetición de cada salida.
+- **Motor balístico propio.** Integración numérica Runge-Kutta 4 con modelos de arrastre G1 y G7, viento y atmósfera. Arma la tabla de tiro con los clicks de corrección de la mira.
+- **Seguridad.** Alerta de regreso y SMS con la ubicación para los contactos de emergencia.
+- **Arquitectura por features.** La lógica pura está separada de la interfaz y probada con Jest, y las reglas de arquitectura se validan con ESLint.
+
+**Stack**
+
+![Expo](https://img.shields.io/badge/Expo_SDK_58-000020?style=flat-square&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native_0.88-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+
+---
+
 ## 📂 Otros proyectos
 
 | Proyecto | Descripción |
@@ -85,7 +107,7 @@ App Android y panel web para productores ganaderos argentinos (dueños de estanc
 | **Tarefero** | App móvil para el cultivo de yerba mate: funcionamiento offline/online, sincronización y reportes. |
 | [**streeamtech.com**](https://streeamtech.com) | Aplicación web completa que desarrollé para un negocio con el que ya no trabajo: diseño UI/UX, frontend, backend y estructura de datos. |
 | [**AgroRutas**](https://github.com/HaberlesLucas/tp1-AgroRutas-moha) | Calcula la ruta más corta de maquinaria agrícola en un lote con obstáculos, con el algoritmo A\* implementado desde cero. API en Python con FastAPI y frontend en React. Trabajo práctico de IA. |
-| [**UI-Struct Parser**](https://github.com/HaberlesLucas/ui-struct-parser) | Analizador léxico y sintáctico para estructuras de interfaces: lexer y parser descendente recursivo LL(1) propios, con errores por línea y columna. React y TypeScript. Trabajo integrador de Teoría de la Computación. |
+| [**UI-Struct Parser**](https://github.com/HaberlesLucas/ui-struct-parser) | Analizador léxico y sintáctico para estructuras de interfaces: lexer y parser descendente recursivo LL(1) propios, con errores por línea y columna. React y TypeScript. Trabajo integrador de Teoría de la Computación, en equipo. |
 | [**Vaca Manager App**](https://github.com/HaberlesLucas/Vaca-Manager-App/blob/main/README.pdf) | Gestión ganadera en Android nativo con Kotlin y SQLite. |
 | [**App Android**](https://github.com/HaberlesLucas/App-Android) | App práctica en Android nativo con RecyclerView y persistencia de datos. |
 
