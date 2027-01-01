@@ -33,6 +33,8 @@ App Android y panel web para productores ganaderos argentinos (dueños de estanc
   <img src="assets/rumbeador-ficha.png" alt="Ficha del animal" width="230"/>
 </p>
 
+Nació como una app nativa en Kotlin, que después rehíce en React Native: [ver la primera versión](https://github.com/HaberlesLucas/Vaca-Manager-App).
+
 **Lo interesante en lo técnico**
 
 - **Offline-first de verdad.** En el campo casi nunca hay cobertura, así que SQLite es la fuente de verdad: migraciones versionadas, triggers que marcan cambios pendientes, borrado lógico y sincronización incremental con Firestore (los conflictos se resuelven con "última edición gana").
@@ -114,7 +116,6 @@ App móvil offline-first para cazadores deportivos. En prueba cerrada en Google 
 | [**streeamtech.com**](https://streeamtech.com) | Aplicación web completa que desarrollé para un negocio con el que ya no trabajo: diseño UI/UX, frontend, backend y estructura de datos. |
 | [**AgroRutas**](https://github.com/HaberlesLucas/tp1-AgroRutas-moha) | Calcula la ruta más corta de maquinaria agrícola en un lote con obstáculos, con el algoritmo A\* implementado desde cero. API en Python con FastAPI y frontend en React. Trabajo práctico de IA. |
 | [**UI-Struct Parser**](https://github.com/HaberlesLucas/ui-struct-parser) | Analizador léxico y sintáctico para estructuras de interfaces: lexer y parser descendente recursivo LL(1) propios, con errores por línea y columna. React y TypeScript. Trabajo integrador de Teoría de la Computación, en equipo. |
-| [**Vaca Manager App**](https://github.com/HaberlesLucas/Vaca-Manager-App/blob/main/README.pdf) | Gestión ganadera en Android nativo con Kotlin y SQLite. |
 
 ---
 
