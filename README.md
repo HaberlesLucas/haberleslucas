@@ -85,7 +85,7 @@ App móvil offline-first para cazadores deportivos. En prueba cerrada en Google 
 - **GPS en segundo plano.** Registra el recorrido con la pantalla apagada, marca puntos con fotos y guía de vuelta al inicio.
 - **Mapas offline** con Mapbox, mapa de calor y repetición de cada salida.
 - **Motor balístico propio.** Integración numérica Runge-Kutta 4 con modelos de arrastre G1 y G7, viento y atmósfera. Arma la tabla de tiro con los clicks de corrección de la mira.
-- **Seguridad.** Alerta de regreso y SMS con la ubicación para los contactos de emergencia.
+- **Seguridad.** Aviso si pasó la hora de regreso y SMS con la ubicación, listo para mandar a los contactos de emergencia.
 - **Arquitectura por features.** La lógica pura está separada de la interfaz y probada con Jest, y las reglas de arquitectura se validan con ESLint.
 
 **Stack**
