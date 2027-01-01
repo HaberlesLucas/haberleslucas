@@ -82,6 +82,12 @@ App Android y panel web para productores ganaderos argentinos (dueños de estanc
 
 App móvil offline-first para cazadores deportivos. En prueba cerrada en Google Play.
 
+<p align="center">
+  <img src="assets/rastro-tabla-de-tiro.png" alt="Tabla de tiro con caída y clicks de corrección" width="230"/>
+  <img src="assets/rastro-sol-y-luna.png" alt="Horarios de sol y luna" width="230"/>
+  <img src="assets/rastro-herramientas.png" alt="Herramientas de campo sin señal" width="230"/>
+</p>
+
 - **GPS en segundo plano.** Registra el recorrido con la pantalla apagada, marca puntos con fotos y guía de vuelta al inicio.
 - **Mapas offline** con Mapbox, mapa de calor y repetición de cada salida.
 - **Motor balístico propio.** Integración numérica Runge-Kutta 4 con modelos de arrastre G1 y G7, viento y atmósfera. Arma la tabla de tiro con los clicks de corrección de la mira.
@@ -109,7 +115,6 @@ App móvil offline-first para cazadores deportivos. En prueba cerrada en Google 
 | [**AgroRutas**](https://github.com/HaberlesLucas/tp1-AgroRutas-moha) | Calcula la ruta más corta de maquinaria agrícola en un lote con obstáculos, con el algoritmo A\* implementado desde cero. API en Python con FastAPI y frontend en React. Trabajo práctico de IA. |
 | [**UI-Struct Parser**](https://github.com/HaberlesLucas/ui-struct-parser) | Analizador léxico y sintáctico para estructuras de interfaces: lexer y parser descendente recursivo LL(1) propios, con errores por línea y columna. React y TypeScript. Trabajo integrador de Teoría de la Computación, en equipo. |
 | [**Vaca Manager App**](https://github.com/HaberlesLucas/Vaca-Manager-App/blob/main/README.pdf) | Gestión ganadera en Android nativo con Kotlin y SQLite. |
-| [**App Android**](https://github.com/HaberlesLucas/App-Android) | App práctica en Android nativo con RecyclerView y persistencia de datos. |
 
 ---
 
